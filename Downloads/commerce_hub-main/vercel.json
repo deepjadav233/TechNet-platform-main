@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/commerce_hub-main/$1" }
+  ]
+}
